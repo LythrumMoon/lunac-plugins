@@ -1,171 +1,142 @@
 [
     {
-        "id":  "clipboard-history",
-        "name":  "剪贴板历史",
-        "description":  "剪贴板历史管理 —— 复制自动记录",
-        "version":  "0.9.8",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/productivity/clipboard-history-0.9.8.zip",
-        "sha256":  "489a7e3bdf96f4842009f3ed3dd4172f670b491db93bd4c94c20cddf778b794e",
-        "keywords":  [
-                         "clipboard",
-                         "history",
-                         "paste",
-                         "剪切板",
-                         "历史",
-                         "剪贴板",
-                         "粘贴",
-                         "复制"
-                     ],
-        "icon":  "📋",
-        "homepage":  "https://github.com/LythrumMoon/Lunac"
-    },
-    {
-        "id":  "convert",
-        "name":  "文件转换",
-        "description":  "PDF / 视频 / 音频格式转换（ffmpeg + 本机 LibreOffice）",
-        "version":  "0.9.9",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/productivity/convert-0.9.9.zip",
-        "sha256":  "9ec4722fee0417ad2358c50133a95cd002e0e14b239b446d884186fb2ff79ad9",
-        "keywords":  [
-                         "转换",
-                         "格式转换",
-                         "转格式",
-                         "convert",
-                         "格式",
-                         "转码",
-                         "提取音频",
-                         "图片转换",
-                         "视频转换",
-                         "音频转换",
-                         "pdf",
-                         "pdf转word",
-                         "pdf转图片",
-                         "mp4转gif"
-                     ],
-        "icon":  "🔄",
-        "homepage":  "https://github.com/LythrumMoon/Lunac"
-    },
-    {
-        "id":  "local-model",
-        "name":  "本地决策模型",
-        "description":  "本地小模型（llama-server）—— 只参与「要不要把消息发给云模型」的决策，省钱",
-        "version":  "0.13.0",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/ai/local-model-0.13.0.zip",
-        "sha256":  "85c5484f0f052e39910f35778df4aaeacf3b30550956f3536e503231302f9283",
-        "keywords":  [
-                         "本地模型",
-                         "本地模型决策",
-                         "local model",
-                         "llama",
-                         "llama-server",
-                         "决策",
-                         "离线",
-                         "gguf",
-                         "省钱"
-                     ],
-        "icon":  "🧠",
-        "homepage":  "https://github.com/LythrumMoon/Lunac"
-    },
-    {
-        "id":  "music",
-        "name":  "音乐",
-        "description":  "LRCLIB 歌词抓取 + Spotify 播放控制",
-        "version":  "0.9.37",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/media/music-0.9.37.zip",
-        "sha256":  "2affd518ae44fb5df6c1a45024794c356072a3d0045c7a94ee85e911da974b85",
-        "keywords":  [
-                         "music",
-                         "音乐",
-                         "歌词",
-                         "music 音乐",
-                         "spotify",
-                         "lyrics",
-                         "lrclib"
-                     ],
-        "icon":  "🎵",
-        "homepage":  "https://github.com/LythrumMoon/Lunac"
-    },
-    {
         "id":  "ocr",
         "name":  "OCR 文字识别",
-        "description":  "OCR 图片文字识别 (PaddleOCR · 离线高精度)",
-        "version":  "0.9.11",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/ocr/ocr-0.9.11.zip",
-        "sha256":  "f6f797a3a0dc0a5ca035db8d051b81684a1662a73cb856a5cb57b0dd9f399655",
+        "description":  "截图 / 图片转文字（PaddleOCR-json 引擎随包下载）",
+        "version":  "2.0.0",
+        "abi":  2,
+        "kind":  "asset-pack",
+        "category":  "ocr",
+        "platforms":  [
+                          "windows"
+                      ],
+        "minHostVersion":  "1.0.1",
+        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/ocr/ocr-2.0.0.zip",
+        "mirrors":  [
+                        "https://cdn.jsdelivr.net/gh/LythrumMoon/lunac-plugins@main/packages/ocr/ocr-2.0.0.zip"
+                    ],
+        "sha256":  "47585c522bb7fdb77265b3052606a6bef0287a9918454de46bef0916a772363f",
         "keywords":  [
                          "ocr",
-                         "识别",
                          "文字识别",
-                         "图像识别",
                          "图片转文字",
-                         "截图识别",
-                         "图识字",
-                         "文字提取"
+                         "截图识字",
+                         "paddleocr"
                      ],
-        "icon":  "🔍",
+        "icon":  "",
         "homepage":  "https://github.com/LythrumMoon/Lunac"
     },
     {
         "id":  "pet",
-        "name":  "桌宠",
-        "description":  "桌宠 —— 独立透明置顶的桌面形象窗（图片或 Live2D 模型，由你自己导入）",
-        "version":  "0.9.65",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/pet/pet-0.9.65.zip",
-        "sha256":  "0917fb925a56b20c53b20800de40abfdf8bb090dad7e449f4a3322245c93e149",
+        "name":  "桌宠引擎与语音",
+        "description":  "Live2D Core 5.1 + ZipVoice 语音资产（桌宠 / 朗读需要）",
+        "version":  "2.0.0",
+        "abi":  2,
+        "kind":  "asset-pack",
+        "category":  "pet",
+        "platforms":  [
+                          "windows"
+                      ],
+        "minHostVersion":  "1.0.1",
+        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/pet/pet-2.0.0.zip",
+        "mirrors":  [
+                        "https://cdn.jsdelivr.net/gh/LythrumMoon/lunac-plugins@main/packages/pet/pet-2.0.0.zip"
+                    ],
+        "sha256":  "52994e92142146a1045cfdd2a91f3c1993c80182f0bee5c58ebb178c8c3225b7",
         "keywords":  [
-                         "桌宠",
-                         "宠物",
-                         "桌面宠物",
                          "pet",
-                         "desktop pet",
+                         "桌宠",
                          "live2d",
-                         "看板娘",
-                         "吉祥物"
+                         "语音",
+                         "朗读",
+                         "zipvoice"
                      ],
-        "icon":  "🐾",
+        "icon":  "",
         "homepage":  "https://github.com/LythrumMoon/Lunac"
     },
     {
-        "id":  "proxy",
-        "name":  "代理",
-        "description":  "系统代理 + 自研代理内核（订阅 / 服务器 / 规则 / 请求日志）",
-        "version":  "0.10.5",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/system/proxy-0.10.5.zip",
-        "sha256":  "0e791e882c3284e6a408f53558bb921527fadc15833b8b2cdf5525bf67047173",
+        "id":  "convert",
+        "name":  "转换引擎（FFmpeg）",
+        "description":  "音视频 / 图片格式转换引擎（FFmpeg 9.1 essentials 随包下载）",
+        "version":  "2.0.0",
+        "abi":  2,
+        "kind":  "asset-pack",
+        "category":  "productivity",
+        "platforms":  [
+                          "windows"
+                      ],
+        "minHostVersion":  "1.0.1",
+        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/productivity/convert-2.0.0.zip",
+        "mirrors":  [
+                        "https://cdn.jsdelivr.net/gh/LythrumMoon/lunac-plugins@main/packages/productivity/convert-2.0.0.zip"
+                    ],
+        "sha256":  "51db47b7725802c92121c0f048d890ea4f5c5be6c25dce580c1b554c504da8e2",
         "keywords":  [
-                         "代理",
-                         "proxy",
-                         "系统代理",
-                         "梯子",
-                         "vpn",
-                         "socks5",
-                         "http proxy",
-                         "订阅",
-                         "服务器"
+                         "convert",
+                         "转换",
+                         "ffmpeg",
+                         "音频",
+                         "视频",
+                         "格式转换"
                      ],
-        "icon":  "🌐",
+        "icon":  "",
+        "homepage":  "https://github.com/LythrumMoon/Lunac"
+    },
+    {
+        "id":  "local-model",
+        "name":  "本地模型（llama.cpp）",
+        "description":  "本机跑 Qwen3-4B：llama-server 随包下载，AI 对话不出本机",
+        "version":  "2.0.0",
+        "abi":  2,
+        "kind":  "sidecar",
+        "category":  "ai",
+        "platforms":  [
+                          "windows"
+                      ],
+        "minHostVersion":  "1.0.1",
+        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/ai/local-model-2.0.0.zip",
+        "mirrors":  [
+                        "https://cdn.jsdelivr.net/gh/LythrumMoon/lunac-plugins@main/packages/ai/local-model-2.0.0.zip"
+                    ],
+        "sha256":  "c12face2be5c9b11142c51d9b396de76538c50e629957f8b7a13149788f6a94f",
+        "keywords":  [
+                         "local",
+                         "本地模型",
+                         "llama",
+                         "qwen",
+                         "离线",
+                         "ai"
+                     ],
+        "icon":  "",
         "homepage":  "https://github.com/LythrumMoon/Lunac"
     },
     {
         "id":  "resource-hub",
-        "name":  "阅读",
-        "description":  "漫画 / 小说 / 番剧 / 电视剧聚合阅读与播放",
-        "version":  "0.2.5",
-        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/reading/resource-hub-0.2.5.zip",
-        "sha256":  "362cd07e0fbd89c63e9f37c8f72c702487a793b088a1069bd1ae35c243d48d4c",
+        "name":  "Lunac 阅读",
+        "description":  "漫画 / 小说 / 番剧来源管理（RSP 规则包浏览器）",
+        "version":  "2.0.0",
+        "abi":  2,
+        "kind":  "webview",
+        "category":  "reading",
+        "platforms":  [
+                          "windows"
+                      ],
+        "minHostVersion":  "1.0.1",
+        "url":  "https://raw.githubusercontent.com/LythrumMoon/lunac-plugins/main/packages/reading/resource-hub-2.0.0.zip",
+        "mirrors":  [
+                        "https://cdn.jsdelivr.net/gh/LythrumMoon/lunac-plugins@main/packages/reading/resource-hub-2.0.0.zip"
+                    ],
+        "sha256":  "1b96f00b45e6eab02acd031d44f919755439f2ec2c8303c1f5ad652f04fa0622",
         "keywords":  [
+                         "reading",
                          "阅读",
                          "漫画",
                          "小说",
                          "番剧",
-                         "电视剧",
-                         "资源",
-                         "read",
-                         "comic",
-                         "novel",
-                         "anime"
+                         "来源",
+                         "规则"
                      ],
         "icon":  "",
-        "homepage":  ""
+        "homepage":  "https://github.com/LythrumMoon/Lunac"
     }
 ]
